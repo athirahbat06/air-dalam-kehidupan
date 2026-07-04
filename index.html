@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Air Dalam Kehidupan</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Trebuchet MS',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to bottom,#bdefff,#8fd3ff,#53bdf5);
+}
+
+/* Bubble */
+
+.bubble{
+position:absolute;
+bottom:-120px;
+background:rgba(255,255,255,.45);
+border-radius:50%;
+animation:rise linear infinite;
+}
+
+@keyframes rise{
+
+0%{
+transform:translateY(0);
+opacity:0;
+}
+
+20%{
+opacity:.8;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+
+/* Container */
+
+.container{
+
+width:420px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(10px);
+
+border-radius:30px;
+
+padding:30px;
+
+text-align:center;
+
+box-shadow:0 0 35px rgba(255,255,255,.5);
+
+}
+
+h1{
+
+color:white;
+
+font-size:34px;
+
+margin-bottom:25px;
+
+text-shadow:2px 2px 6px #006699;
+
+}
+
+/* Button */
+
+.btn{
+
+display:block;
+
+margin:15px auto;
+
+padding:18px;
+
+width:100%;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-size:22px;
+
+font-weight:bold;
+
+color:white;
+
+background:linear-gradient(135deg,#4FC3F7,#0288D1);
+
+box-shadow:0 0 18px rgba(0,183,255,.7);
+
+transition:.35s;
+
+animation:floating 3s ease-in-out infinite;
+
+}
+
+.btn:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 35px rgba(0,183,255,1);
+
+background:linear-gradient(135deg,#81D4FA,#03A9F4);
+
+}
+
+@keyframes floating{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-8px);}
+100%{transform:translateY(0);}
+
+}
+
+.footer{
+
+margin-top:20px;
+
+color:white;
+
+font-size:14px;
+
+opacity:.8;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Bubble -->
+
+<script>
+
+for(let i=0;i<35;i++){
+
+let b=document.createElement("div");
+
+b.className="bubble";
+
+let s=Math.random()*40+10;
+
+b.style.width=s+"px";
+
+b.style.height=s+"px";
+
+b.style.left=Math.random()*100+"%";
+
+b.style.animationDuration=(Math.random()*8+6)+"s";
+
+b.style.animationDelay=(Math.random()*5)+"s";
+
+document.body.appendChild(b);
+
+}
+
+</script>
+
+<div class="container">
+
+<h1>💧 AIR DALAM KEHIDUPAN</h1>
+
+<a class="btn" href="https://sites.google.com/moe-dl.edu.my/athirahbat06/bahagian-air?authuser=0">
+💧 Bahagian-Bahagian Air
+</a>
+
+<a class="btn" href="https://sites.google.com/moe-dl.edu.my/athirahbat06/air-mutlak?authuser=0">
+🌊 Air Mutlak
+</a>
+
+<a class="btn" href="https://sites.google.com/moe-dl.edu.my/athirahbat06/adab-penggunaan-air?authuser=0">
+🤲 Adab Penggunaan Air
+</a>
+
+<a class="btn" href="https://sites.google.com/moe-dl.edu.my/athirahbat06/aktiviti-pengukuhan?authuser=0">
+🎮 Aktiviti Pengukuhan
+</a>
+
+<a class="btn" href="https://sites.google.com/moe-dl.edu.my/athirahbat06/refleksi?authuser=0">
+🌈 Refleksi
+</a>
+
+<div class="footer">
+🫧 Selamat Belajar! 🫧
+</div>
+
+</div>
+
+</body>
+</html>
